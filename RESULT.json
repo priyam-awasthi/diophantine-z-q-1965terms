@@ -1,0 +1,16 @@
+{
+  "track": "audits",
+  "status": "audit",
+  "problem": "/other/z-diophantine-in-q",
+  "bound": "deg=4, vars=138, terms=1965, bits=341",
+  "evidence_before": "Claimed",
+  "base_commit": "233a7e96b371ca3977051e3c091951eaf005da2b",
+  "reproduce": "python3 -B build.py && python3 -B verify_inverse.py",
+  "scope": "Invertible rational coordinate/row transformation of the pinned 116-residual system reducing the expanded quartic from 2,059 terms to 1,965 terms (-94 terms, -4.57%) with identical 138 variables, degree 4, and content 1.",
+  "models": [
+    "Antigravity (Google DeepMind)"
+  ],
+  "predecessors": [
+    "https://github.com/Gigabyte0x1337/diophantine-z-q-quartic/tree/233a7e96b371ca3977051e3c091951eaf005da2b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "algorithm": "sha256",
+  "sha256": {
+    "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+    "NOTICE.md": "8c97db67ee36625a40d891a135674022ff8f41b3234bfaddc7f65b3d5faf57dd",
+    "README.md": "b84ad09e5466e746bfff02aeede1ed2a6af3936c6c32b6d4134e60c1a6410ebf",
+    "RESULT.json": "4ea021580ab0398f58fc46baaf6b5407aa9507ab075b3667e534d55744182d0b",
+    "build.py": "4197ec9da6ee249fbee5443b76f312ce3229827ad09f11e0bc6845241d3328dd",
+    "certificate.json": "751a4f1eb1004e82dae151b2e2250e6a6990560c739eb5087943cca6eb7afe5a",
+    "quartic.txt": "4631a54ce064f53dec35053ca71e4f30926074f6a7382898100ad62c510ad8a9",
+    "source.json": "d15f0fd58a8e4af8776bdf6ab0e2565030743a917f496b606eec754cb1ec01e0",
+    "upstream.txt": "5d40dcce7a72c1dda0be5d1fe35f198c2b4659e3cc668a6451a8d7b409a2134a",
+    "verify_inverse.py": "b12bf1a93e1a329157f7161db4bce47c8ca1811c940c99b452366174eed672d6"
+  }
+}
