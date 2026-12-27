@@ -2,8 +2,8 @@
   "algorithm": "sha256",
   "sha256": {
     "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
-    "NOTICE.md": "8c97db67ee36625a40d891a135674022ff8f41b3234bfaddc7f65b3d5faf57dd",
-    "README.md": "b84ad09e5466e746bfff02aeede1ed2a6af3936c6c32b6d4134e60c1a6410ebf",
+    "NOTICE.md": "7ae74da12870926fa52c35441df4595e035520d675f4765734a394e8e4097197",
+    "README.md": "34dc8a252c80990c659647ea096e55d520fd4872b7f2badd37e29d5d64baa91f",
     "RESULT.json": "4ea021580ab0398f58fc46baaf6b5407aa9507ab075b3667e534d55744182d0b",
     "build.py": "4197ec9da6ee249fbee5443b76f312ce3229827ad09f11e0bc6845241d3328dd",
     "certificate.json": "751a4f1eb1004e82dae151b2e2250e6a6990560c739eb5087943cca6eb7afe5a",

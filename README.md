@@ -31,7 +31,7 @@ python3 -B verify_inverse.py
 
 `build.py` checks `source.json` SHA-256 (`d15f0fd58a8e4af8776bdf6ab0e2565030743a917f496b606eec754cb1ec01e0`), replays every operation in `certificate.json` over exact integers/rationals, confirms `variables=138, degree=4, terms=1965, content=1`, and matches `quartic.txt` byte-for-byte. `verify_inverse.py` independently validates invertibility over $\mathbb{Q}$ and rejects 3 negative controls (zero scale, scaling `x1`, zero weight).
 
-## Attribution & AI disclosure
+## Attribution
 
 - Upstream source system & `build.py`: `Gigabyte0x1337/diophantine-z-q-quartic` @ `233a7e96b371ca3977051e3c091951eaf005da2b` (see [LICENSE](LICENSE), [NOTICE.md](NOTICE.md)).
-- 1,965-term invertible certificate & `verify_inverse.py`: Priyam Awasthi, assisted by Antigravity (Google DeepMind).
+- 1,965-term invertible certificate & `verify_inverse.py`: Priyam Awasthi (AI-assisted: Antigravity).
